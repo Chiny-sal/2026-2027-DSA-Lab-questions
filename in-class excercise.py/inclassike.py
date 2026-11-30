@@ -22,8 +22,3 @@ def getiteam(self,k):
     return cur.data
 
 
-def count_nodes(self,node):
-    if node.next==None:
-        return 1
-    else:
-        return count_nodes(node.right)+ count_nodes(node.left)+1
